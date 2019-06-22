@@ -23,7 +23,7 @@ Il existe différents types d'utilisateurs :
   - Le lien entre les clients et les DB est sécurisé
 
 - Stockage des données :
-  - Seul un admin peut valider l'ajout / la modification / la suppresion d'une DB
+  - Seul un admin peut valider l'ajout / la modification / la suppression d'une DB
 
 - Affichage des données :
   - L'accès aux données est régulé par les droits des Utilisateurs
