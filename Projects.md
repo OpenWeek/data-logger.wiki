@@ -28,7 +28,7 @@ Ce projet reprend l'avancement de la partie Front-End de la WebApp. Il est divis
   
     Page de création de compte pour les nouveaux `User` (seulement accessible aux *admin*)
 
-- ### [Gestion des `Project`]()
+- ### [Gestion des `Project`](https://github.com/OpenWeek/data-logger/projects/6)
 
   > __Règle de lecture__ : le `User` est *admin* ou est *membre* du `Project`
 
@@ -65,7 +65,7 @@ Ce projet reprend l'avancement de la partie Front-End de la WebApp. Il est divis
     Toute modification sur cette page doit être validée par un *admin* (place le `Project` concerné en *state* 'pending' et tous les `Clients` liés à ce `Project` en *enable*=false; cfr [diagramme d'état des Projets]()).
 
 
-- ### [Gestion des `SensorItem`]()
+- ### [Gestion des `SensorItem`](https://github.com/OpenWeek/data-logger/projects/8)
 
   > __Règle de lecture__ : le `User` est *admin* ou est *membre* d'un `Projet` auquel le `Client` (contenant le `SensorItem`) *appartient* / est *attaché* 
 
@@ -91,7 +91,7 @@ Ce projet reprend l'avancement de la partie Front-End de la WebApp. Il est divis
 
 
 
-- ### Gestion des Clients
+- ### [Gestion des Clients](https://github.com/OpenWeek/data-logger/projects/5)
   
   - #### Overview des Clients
   
@@ -128,7 +128,7 @@ Ce projet reprend l'avancement de la partie Back-End de la WebApp. Il est compos
 
   - #### `SFTP server`
 
-## [Clients managment](https://github.com/OpenWeek/data-logger/projects/)
+## [Clients managment](https://github.com/OpenWeek/data-logger/projects/10)
 
 Ce projet reprend tout ce qui concerne la manipulation des clients, à savoir :
 
